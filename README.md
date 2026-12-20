@@ -1,4 +1,4 @@
-# yerkebulan111-sqat-assignment2
+# Simple Selenium Webdriver Practice
 
 Selenium WebDriver test suite in Python (`pytest`).
 
